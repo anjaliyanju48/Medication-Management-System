@@ -1,0 +1,6 @@
+{
+  "name": "MediCare – Old Age Home Medication Management System",
+  "description": "Smart medication management system for old age homes with resident profiles, prescriptions, scheduling, administration tracking, expiry alerts, AI medicine identification, voice reminders, analytics, PDF reports, and family portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
